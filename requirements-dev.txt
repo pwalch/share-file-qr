@@ -26,7 +26,7 @@ docutils==0.18.1
     # via readme-renderer
 flake8==4.0.1
     # via -r requirements-dev.in
-idna==3.3
+idna==3.7
     # via requests
 importlib-metadata==4.8.2
     # via
