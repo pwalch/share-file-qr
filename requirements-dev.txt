@@ -84,7 +84,7 @@ toml==0.10.2
     # via mypy
 tomli==1.2.2
     # via black
-tqdm==4.62.3
+tqdm==4.66.3
     # via twine
 twine==3.7.1
     # via -r requirements-dev.in
