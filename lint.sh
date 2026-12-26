@@ -7,7 +7,7 @@ LINT_LOCATIONS=(sharefileqr)
 echo "Starting linting script"
 
 echo "Linting with black..."
-python -m black --target-version py39 --check --diff \
+python -m black --target-version py311 --check --diff \
     "${LINT_LOCATIONS[@]}"
 
 echo "Linting with isort..."

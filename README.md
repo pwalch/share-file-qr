@@ -9,7 +9,7 @@ by [Claudio d'Angelis](https://claudiodangelis.com/).
 
 ## Installation
 
-This program requires Python 3.9 or later.
+This program requires Python 3.11 or later.
 
 Installation:
 * `pipx install share-file-qr`

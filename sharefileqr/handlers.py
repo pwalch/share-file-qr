@@ -1,4 +1,4 @@
-from typing import Optional
+from typing import Optional, Union
 
 import tornado.web
 
@@ -13,8 +13,13 @@ class ImageHandler(tornado.web.RequestHandler):
 
 
 class OctetStreamStaticFileHandler(tornado.web.StaticFileHandler):
-    def initialize(self, path: str, default_filename: Optional[str] = None) -> None:
-        super().initialize(path)
+    def initialize(
+        self,
+        path: str,
+        default_filename: Optional[str] = None,
+        allowed_symlink_directory: Union[str, list[str], None] = None,
+    ) -> None:
+        super().initialize(path, default_filename, allowed_symlink_directory)
         # TODO: First had python-magic as a dependency, but this
         # forced users to install the C library libmagic.
         # To keep the application easy to install, this python-magic
